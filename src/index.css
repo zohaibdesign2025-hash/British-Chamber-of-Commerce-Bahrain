@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-arabic: "Noto Sans Arabic", "DM Sans", sans-serif;
+
+  --color-bccb-red: #e01a3b;
+  --color-bccb-red-dark: #c41230;
+  --color-bccb-pink: #fceef1;
+  --color-bccb-pink-border: #f5c7d0;
+  --color-bccb-navy: #0a2540;
+  --color-bccb-ink: #111827;
+  --color-bccb-muted: #6b7280;
+  --color-bccb-border: #e9ecf1;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    color: var(--color-bccb-ink);
+    background-color: #eceff3;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-arabic {
+    font-family: var(--font-arabic);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.bccb-card-shadow {
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.07);
+}
+
+.bccb-tile-shadow {
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

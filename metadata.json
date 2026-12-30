@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix British Chamber of Commerce Bahrain",
+  "description": "Mobile-first hub for BCCB members, events, insights, partnerships, and UK-Bahrain trade connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
